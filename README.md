@@ -28,7 +28,7 @@ MinaStudy bu üç soruya cevap vermek için yapıldı. Hedefini, sınıfını ve
 
 ## Öne çıkanlar
 
-| | |
+| Özellik | Ne yapar |
 |---|---|
 | 🗓️ **Sana göre kurulan program** | Hedefine, sınıfına, okul ve dershane saatlerine göre haftalık program hazırlanır. |
 | ✅ **Her gün ne çalışacağın hazır** | "Bugün" ekranı o anki görevi, süresini ve günün kalanını gösterir. Başla, bitir, geç. |
